@@ -1,16 +1,18 @@
-## Hi there 👋
+# Merhaba, ben Ayten Elif! 👋
 
-<!--
-**aytenelif535-spec/aytenelif535-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+C, Python ve Web (HTML / CSS / JavaScript) ile projeler geliştiriyorum; siber güvenlik araçları, küçük oyunlar ve günlük hayatı kolaylaştıran uygulamalar üzerine çalışıyorum.
 
-Here are some ideas to get you started:
+## 🚀 Öne Çıkan Projeler
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Proje | Açıklama | Teknoloji | Canlı Demo |
+| --- | --- | --- | --- |
+| [**Kitaplığım**](https://github.com/aytenelif535-spec/kitaplik) | Kişisel kitap takip, not, alıntı, hedef ve puanlama uygulaması (PWA) | HTML, CSS, JS | [Aç](https://aytenelif535-spec.github.io/kitaplik/) |
+| [**Bubble Shooter**](https://github.com/aytenelif535-spec/raylib_project) | Raylib ile geliştirilmiş klasik Bubble Shooter oyunu | C | — |
+| [**XOR Crypt**](https://github.com/aytenelif535-spec/xor-crypt) | XOR tabanlı basit şifreleme aracı | C | — |
+| [**Port Scanner**](https://github.com/aytenelif535-spec/port-scanner) | Temel seviye port tarama aracı | Python | — |
+| [**Şifre Oyunu**](https://github.com/aytenelif535-spec/sifre-oyunu) | Tarayıcı tabanlı şifre oyunu | HTML, JS | [Aç](https://aytenelif535-spec.github.io/sifre-oyunu/) |
+| [**Siber Güvenlik Araçları**](https://github.com/aytenelif535-spec/siber-guvenlik-araclari) | Temel siber güvenlik araçları web arayüzü | HTML, JS | [Aç](https://aytenelif535-spec.github.io/siber-guvenlik-araclari/) |
+
+## 🛠️ Kullandığım Teknolojiler
+- **Diller:** C, Python, JavaScript, HTML, CSS
+- **İlgi Alanları:** Siber Güvenlik, Oyun Geliştirme, Web & PWA Uygulamaları
