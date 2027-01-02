@@ -1,4 +1,4 @@
-# Merhaba, ben Ayten Elif! 👋
+# Merhaba, ben Elif Ayten! 👋
 
 C, Python ve Web (HTML / CSS / JavaScript) ile projeler geliştiriyorum; siber güvenlik araçları, küçük oyunlar ve günlük hayatı kolaylaştıran uygulamalar üzerine çalışıyorum.
 
